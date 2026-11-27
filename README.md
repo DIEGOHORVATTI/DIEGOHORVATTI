@@ -26,7 +26,10 @@ SaaS for law firms: every answer cites the official source (laws and case law wi
 calculation, case and deadline tracking, DJEN court publications by email, and writing in the
 lawyer's own style. Bun + oRPC monorepo with AI agents, document OCR and recurring billing.
 
-<p align="center"><img src="assets/hamurabia.jpg" alt="Hamurab IA" width="900" /></p>
+<p align="center">
+  <img src="assets/hamurabia.jpg" alt="Hamurab IA" width="900" />
+  <img src="https://github.com/user-attachments/assets/29de9136-f3de-437f-b76d-0218f34139f2" alt="Hamurab IA" width="900" />
+</p>
 
 [Website](https://hamurabia.com)
 
