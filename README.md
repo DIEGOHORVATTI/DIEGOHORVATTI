@@ -27,7 +27,6 @@ inventory, working offline in the field. Web dashboard + Android app.
 
 <p align="center">
   <img src="assets/champ-app.jpg" alt="Champ app screens" width="560" />
-  <img src="assets/champ-web.jpg" alt="Champ website" width="560" />
 </p>
 
 [Google Play](https://play.google.com/store/apps/details?id=com.diegohorvatti.champ) · [Website](https://champ.horvatti.com)
