@@ -10,7 +10,7 @@ APIs, data pipelines and AI agents. I also modernize legacy frontends: test cove
 
 ---
 
-### Products on Google Play
+### Products
 
 #### ScaleAi: workout and diet tracker with AI
 Almost **1,000 installs**, 500+ active devices at peak, 22k meals and 1.2k workouts logged.
@@ -20,6 +20,15 @@ Contracts-first monorepo: API, web, landing page and React Native/Expo app.
 <p align="center"><img src="assets/scaleai.jpg" alt="ScaleAi app screens" width="900" /></p>
 
 [Google Play](https://play.google.com/store/apps/details?id=com.diegohorvatti.scale) · [Website](https://scale.horvatti.com)
+
+#### Hamurab IA: AI legal assistant for lawyers
+SaaS for law firms: every answer cites the official source (laws and case law with links), deadline
+calculation, case and deadline tracking, DJEN court publications by email, and writing in the
+lawyer's own style. Bun + oRPC monorepo with AI agents, document OCR and recurring billing.
+
+<p align="center"><img src="assets/hamurabia.jpg" alt="Hamurab IA" width="900" /></p>
+
+[Website](https://hamurabia.com)
 
 #### Champ: cattle breeding management
 For farms in Mato Grosso do Sul: fixed-time AI (IATF) protocols, pregnancy diagnosis, births and
